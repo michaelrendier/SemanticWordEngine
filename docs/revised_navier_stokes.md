@@ -139,7 +139,7 @@ J_cross[k] = |J_pos[k] × J_neg[k]|
 J_cross is the sedenion cross product of the forward (Riemann) and backward (Fermat) currents at zero k. It is:
 
 - **Never emitted.** It does not appear in speak() output.
-- **The condensation driver.** When J_cross[k] > GAP = 0.000707 (the Yang-Mills mass gap), zero k is a candidate for condensation.
+- **The condensation driver.** When J_cross[k] > GAP = 0.000707 (the onset residue Δ of d* (not a mass gap; ACA-001)), zero k is a candidate for condensation.
 - **The 11th M-Theory dimension.** The five M-Theory consistency checks per zero are the five string-theory limits. J_cross is the compactification radius — below GAP it is compactified (not observable), above GAP it is extended (drives condensation).
 
 The Yang-Mills mass gap GAP = 0.000707 is the spectral floor — the minimum nonzero energy level in the sedenion field. This is the mass gap that the Yang-Mills Millennium Prize asks to prove exists. The engine implements it directly as the condensation threshold.
