@@ -13,6 +13,13 @@ The prime preexists the alphabet. The equator does not move.
 
 ## What the Code Does
 
+> **[RETRACTED 2026-12-07 (Clean House pass on the Gemini work; ACA-020 context, `Ainulindale/wiki/153_ainulindale_timeline.md`, ledger X-84). The text and the listing below are kept as written.**
+> **1.** The listing is not what the code prints. Run: water, eau, aqua, wasser → zero #2; agua → #3. light, lumière, licht → #3; lux → #4; luz → #1.
+> **2.** σ = 0.5 is returned for any input ("qzx", "", "7"): `forced_sigma` solves e^(−σE) = e^(−(1−σ)E), which is true at σ = ½ for every E. It is not a property of the word.
+> **3.** The zero is the one nearest 50·E, with E between d*_spec and the Lambert fixed point set by a golden-ratio hash of the spelling, so only zeros 1–4 can be reached. Agreement between words is partly chance.
+> **4.** `_str_to_int` sends every character outside printable ASCII to the space: "lumière" and "lumi re" share an address.
+> Re-measure with `python3 semantic_engine.py`.**]**
+
 Every word or phrase in any language maps to a unique address `(n, σ)` where n is a Riemann zero ordinal and σ = 0.500000. Always. Not assigned — derived from the Noether balance in the code.
 
 ```
